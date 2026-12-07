@@ -1,0 +1,11 @@
+{
+    "cname": null,
+    "custom_404": false,
+    "build_type": "workflow",
+    "source": {
+        "branch": "main",
+        "path": "/"
+    },
+    "public": "true",
+    "https_enforced": true
+}

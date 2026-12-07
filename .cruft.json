@@ -1,0 +1,26 @@
+{
+  "template": "https://github.com/TouyeAchille/cookiecutter-mlops-pypackage-project-template.git",
+  "commit": "4b16f46648773f61f83d4813ff3e479db179cdee",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "salary prediction",
+      "project_slug": "salary_prediction",
+      "package_name": "salary_prediction",
+      "project_team": "esme",
+      "author_name": "esme",
+      "author_email": "esme@gmail.com",
+      "python_version": "3.11",
+      "version": "0.1.0",
+      "description": "salarie prediction",
+      "year": "2026",
+      "mlflow_version": "3.18.0",
+      "github_owner": "TouyeAchille",
+      "default_branch": "main",
+      "github_repo_visibility": "public",
+      "_template": "https://github.com/TouyeAchille/cookiecutter-mlops-pypackage-project-template.git",
+      "_commit": "4b16f46648773f61f83d4813ff3e479db179cdee"
+    }
+  },
+  "directory": null
+}
