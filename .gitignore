@@ -226,3 +226,10 @@ __marimo__/
 
 # mlflow
 mlflow.db
+# Lab 2: data & artifacts (versioned by Delta / MLflow)
+data/raw/
+data/processed/
+outputs/*
+!outputs/.gitkeep
+mlruns/*
+!mlruns/.gitkeep
