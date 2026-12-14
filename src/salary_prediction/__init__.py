@@ -1,2 +1,4 @@
 def main() -> None:
-    print("Hello from mlops!")
+    from salary_prediction.scripts import run
+
+    run()

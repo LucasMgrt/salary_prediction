@@ -1,0 +1,40 @@
+---
+# Single source of truth for dataset locations and baseline parameters.
+# No secrets here: service URLs (MLflow) come from environment variables.
+
+datasets:
+  adult:
+    name: census_adult
+    raw_path: data/raw/census.csv
+    processed_path: data/processed/adult_cleaned.parquet
+    delta_path: data/processed/salaries_delta
+    target_column: salary
+    positive_label: ">50k"
+    test_size: 0.20
+    random_seed: 42
+
+training:
+  cv_folds: 5
+  selection_metric: f1
+  numeric_features:
+    - age
+    - education-num
+    - capital-gain
+    - capital-loss
+    - hours-per-week
+  categorical_features:
+    - workclass
+    - marital-status
+    - occupation
+    - relationship
+    - race
+    - sex
+    - native-country
+  dropped_features:
+    - fnlgt
+    - education
+
+mlflow:
+  experiment_name: salary_prediction
+  registered_model_name: salary_prediction
+  min_f1_for_promotion: 0.65

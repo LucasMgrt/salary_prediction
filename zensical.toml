@@ -13,6 +13,9 @@ site_name = "Documentation"
 nav = [
   { "Get started" = "index.md" },
   { "Markdown in 5min" = "markdown.md" },
+  { "Lab 2 | Partie II" = "lab2_partie2.md" },
+  { "Model card" = "model_card.md" },
+  { "Monitoring" = "monitoring.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]

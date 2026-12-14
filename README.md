@@ -50,3 +50,15 @@ source .venv/bin/activate
 
 
 ## Technical Architecture
+
+## Lab 2 | Usage
+
+```bash
+uv sync
+make compose-up                   # MLflow on http://localhost:5050
+uv run pytest
+uv run salary_prediction train    # train, track and register the model
+uv run salary_prediction serve    # prediction API on http://127.0.0.1:8000/docs
+```
+
+See `docs/lab2_partie2.md`, `docs/model_card.md` and `docs/monitoring.md`.
